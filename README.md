@@ -1,5 +1,4 @@
-Markdown
-# CSC110 Final Project: Learning by Crafting
+# CSC110 Final Project
 
 - **Homework Topic:** Conditionals
 - **In-Class Activity Topic:** Functions
